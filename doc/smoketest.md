@@ -19,8 +19,8 @@ Kickstart plugins *that are enabled* should be working
 - [ ] Git Signs
     - `<leader>ghs` should stage a hunk of changes
     - `<leader>ghr` should reset a hunk of changes
-    - `<leader>ghS` should stage a buffer of changes
-    - `<leader>ghR` should reset a buffer of changes
+    - `<leader>gS` should stage a buffer of changes
+    - `<leader>gR` should reset a buffer of changes
     - `<leader>ghp` should preview changes in a git hunk
     - `<leader>gb` should show the git blame line
     - `<leader>gd` should show the git diff since the index
