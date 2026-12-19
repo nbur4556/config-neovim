@@ -11,11 +11,6 @@ A manual smoketest checklist to ensure features are working:
     - r -> [R]e[N]ame
     - s -> [S]earch
     - t -> [T]oggle
-
-### Kickstart
-Kickstart plugins *that are enabled* should be working
-- [ ] Autopairs
-    - Brackets, parenthesis, etc, should automatically close
 - [ ] Git Signs
     - `<leader>ghs` should stage a hunk of changes
     - `<leader>ghr` should reset a hunk of changes
@@ -25,26 +20,35 @@ Kickstart plugins *that are enabled* should be working
     - `<leader>gb` should show the git blame line
     - `<leader>gd` should show the git diff since the index
     - `<leader>gD` should show the git diff since the last commit
+
+### Kickstart
+Kickstart plugins *that are enabled* should be working
+- [ ] Autopairs
+    - Brackets, parenthesis, etc, should automatically close
 - [ ] IndentLine
     - Should see visual indentation guides for indented lines
 
 ### Custom
 Custom plugins should be working
+- [ ] Guttermarks
+    - Marks (place a mark with `m<char>`) should be displayed in the gutter by their character
+    - `:delm <char>` removes mark
+- [ ] Hardtime
+    - Repeated use of `h`, `j`, `k`, `l` should be blocked
+    - `:Hardtime toggle` should toggle hardtime on and off
 - [ ] Oil
     - Shortcut `<leader>-` should open Oil
+- [ ] Remote SSHFS
+    - Should be able to remotely access a directory using the `:RemoteSSHFSConnect` command
 - [ ] Snacks
     - Should load dashboard at start, and `<leader>=` should open dashboard
-    - `<leader>gr` should open the remote git repository in a browser
+    - `<leader>gB` should open the remote git repository in a browser
     - `<leader>gl` should open lazy git
     - `<leader>no` should open a scratchpad
     - `<leader>ns` browses existing notes in scratchpad
     - `<leader><C-t>` should open a terminal
 - [ ] VimTmuxNavigator
     - Should be able to navigate between nvim and tmux panes using `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>` for each respective direction
-- [ ] Remote SSHFS
-    - Should be able to remotely access a directory using the `:RemoteSSHFSConnect` command
-- [ ] Guttermarks
-    - Marks (place a mark with `m<char>`) should be displayed in the gutter by their character
 
 ### Themes
 - [ ] Catppuccin Theme
